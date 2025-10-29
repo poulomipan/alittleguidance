@@ -1,0 +1,26 @@
+import java.util.Scanner;
+class firsteventhenodd {
+    public static void main (String[]args){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter the no. of integer you want to enter");
+        int integer=sc.nextInt();
+        int[]arr=new int[integer];
+        for (int p=0;p<integer;p++){
+            System.out.println("enter integer");
+            arr[p]=sc.nextInt();
+        }
+        
+        for(int i=0;i<integer;i++){
+            int s=arr[i];
+            if(s%2==0){
+                System.out.println(s);}
+            else{
+            for(int j=1;j<=s;j++){
+                System.out.print("0");
+            
+            }
+            System.out.println();
+        }
+    }
+}
+}
